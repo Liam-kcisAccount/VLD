@@ -1,7 +1,7 @@
 {
   "name": "Liam Fang",
   "grade": "Grade 12",
-  "tagline": "Learning Python via online selflearning website",
+  "tagline": "Learning Python via online studying website",
   "about": "I'm working through freeCodeCamp's Python curriculum for VLD this year — mostly because I want a real, practical coding foundation before I apply to university, not because anyone assigned it to me. This site is my course log, my weekly reflection journal, and the evidence of what I've actually built along the way.\n\nEverything here gets updated weekly. If a page looks stale, that's a fair thing to ask me about.",
   "course_name": "Python Certification",
   "course_url": "https://www.freecodecamp.org/learn/python-v9/",
@@ -21,7 +21,7 @@
     },
     {
       "label": "Last updated",
-      "value": "2026-09-18"
+      "value": "2026-12-11"
     }
   ]
 }
