@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-09-01",
-      "focus_grade": "B",
-      "what_i_worked_on": "(SEED SAMPLE WILL BE DELETED) Replace this seed entry from /admin. Say specifically what you worked on this session — the module, project, or concept.",
-      "what_was_hard": "(SEED SAMPLE WILL BE DELETED) Name something that was actually difficult, and what you did about it (looked it up, asked, tried a different approach, went back over something).",
-      "next_step": "(SEED SAMPLE WILL BE DELETED) One concrete thing you'll do next session."
-    },
-    {
       "date": "2026-09-18",
       "what_i_worked_on": "Create this website using Claude and netlify",
       "what_was_hard": "Unable to edit the website, and the solution is to give a more specific command to AI.",
@@ -18,37 +11,43 @@
       "what_i_worked_on": "I covered 5 theory lesson in python which include the application of Python and types of variables. I also finished a workshop where I got to build a report card printer",
       "what_was_hard": "I did java before and the habit in java is quite different from python. I need to remind myself that I’m doing python right now not java.",
       "next_step": "I’ll keep working on the lessons about python on free code camp",
-      "date": "2026-10-02"
+      "date": "2026-10-02",
+      "focus_grade": "A"
     },
     {
       "date": "2026-10-30",
       "what_i_worked_on": "I continued working on my Python course. I learned about how to deal with string using python.",
       "what_was_hard": "I almost get a question wrong because one of the option is the format of one language I learned before. ",
-      "next_step": "I will continue to do the workshop, which is the next step in the lesson plan, and go step by step to build my python ability"
+      "next_step": "I will continue to do the workshop, which is the next step in the lesson plan, and go step by step to build my python ability",
+      "focus_grade": "A"
     },
     {
       "date": "2026-11-06",
       "what_i_worked_on": "I finished a workshop about building an employee profile generator.",
       "what_was_hard": "I was struggling with step 15. I could not find out what was wrong, but the system kept telling me to debug. However, I looked back at the whole section of code and finally found a misspelling of a variable name.",
-      "next_step": "In the next session, I will continue working on my Python certification on freeCodeCamp. Next step is about a employee profile validator, which should be able to finish in next class."
+      "next_step": "In the next session, I will continue working on my Python certification on freeCodeCamp. Next step is about a employee profile validator, which should be able to finish in next class.",
+      "focus_grade": "A"
     },
     {
       "date": "2026-11-13",
       "what_i_worked_on": "I finished half of the employee validator workshop",
       "what_was_hard": "The system keeps giving errors, but I can’t find the root cause, ",
-      "next_step": "I will continue work on my employee validator workshop and learn how to code practically\n"
+      "next_step": "I will continue work on my employee validator workshop and learn how to code practically\n",
+      "focus_grade": "A"
     },
     {
       "date": "2026-11-26",
       "what_i_worked_on": "I finished a workshop about building an employee profile validator.",
       "what_was_hard": "This workshop is longer than any of the previous workshops. I have to manage more variables, and I need to be more careful about syntax errors.",
-      "next_step": "In the next session, I will continue learning numbers and numerical operations in Python."
+      "next_step": "In the next session, I will continue learning numbers and numerical operations in Python.",
+      "focus_grade": "A"
     },
     {
       "date": "2026-12-04",
       "what_i_worked_on": "I learned three sessions on numerical operations and how it will be used in f strings.",
       "what_was_hard": "The operation method is slightly different from the coding language I learned before. I need to be aware of the difference.",
-      "next_step": "I will continue on the python lesson and start the bill splitter workshop."
+      "next_step": "I will continue on the python lesson and start the bill splitter workshop.",
+      "focus_grade": "A"
     }
   ]
 }
