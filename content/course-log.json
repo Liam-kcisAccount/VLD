@@ -1,16 +1,36 @@
 {
+  "course_name": "Python Certification",
+  "provider": "freeCodeCamp",
+  "course_url": "https://www.freecodecamp.org/learn/python-v9/",
+  "why": "Python is one of the most popular programming languages in the world. Studying it can be extremely useful for my college and my career.",
+  "approved_date": "2026-09-01",
+  "supervisor_teacher": "Ms. Joyce Yaung",
+  "status": "In progress",
   "switches": [],
   "log": [
     {
-      "date": "2026-09-01",
-      "note": "Replace this seed entry from the /admin panel. A course-log entry should say what module or project you worked on, and roughly how far you got."
+      "date": "2026-10-02",
+      "note": "I covered 5 theory lesson in python which include the application of Python and types of variables. I also finished a workshop where I got to build a report card printer"
+    },
+    {
+      "date": "2026-10-30",
+      "note": "I continued working on my Python course. I learned about how to deal with string using python."
+    },
+    {
+      "date": "2026-11-06",
+      "note": "I finished a workshop about building an employee profile generator."
+    },
+    {
+      "date": "2026-11-13",
+      "note": "I finished half of the employee validator workshop."
+    },
+    {
+      "date": "2026-11-27",
+      "note": "I finished a workshop about building an employee profile validator."
+    },
+    {
+      "date": "2026-12-04",
+      "note": "I learned three sessions of numerical operations and how it will be use in f strings."
     }
-  ],
-  "why": "Python is one of the most popular programming languages in the world. Studying it can be extremely useful for my college and my career.",
-  "supervisor_teacher": "Ms. Joyce Yaung",
-  "course_url": "https://www.freecodecamp.org/learn/python-v9/",
-  "course_name": "Python Certification",
-  "provider": "freeCodeCamp",
-  "status": "In progress",
-  "approved_date": "2026-08-01"
+  ]
 }
