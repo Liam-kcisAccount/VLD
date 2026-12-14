@@ -31,12 +31,12 @@
     {
       "date": "2026-11-13",
       "what_i_worked_on": "I finished half of the employee validator workshop",
-      "what_was_hard": "The system keeps giving errors, but I can’t find the root cause, ",
+      "what_was_hard": "The system keeps saying it's wrong, but I can’t find the root cause. I redo all of my work to avoid minor formatting discrepancies with the standard response.",
       "next_step": "I will continue work on my employee validator workshop and learn how to code practically\n",
       "focus_grade": "A"
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "what_i_worked_on": "I finished a workshop about building an employee profile validator.",
       "what_was_hard": "This workshop is longer than any of the previous workshops. I have to manage more variables, and I need to be more careful about syntax errors.",
       "next_step": "In the next session, I will continue learning numbers and numerical operations in Python.",
