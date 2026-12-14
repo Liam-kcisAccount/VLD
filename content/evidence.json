@@ -1,17 +1,64 @@
 {
   "items": [
     {
-      "date": "2026-09-01",
-      "title": "Seed entry — replace me",
-      "type": "note",
-      "description": "Add real evidence from /admin as you finish things: a certificate, a screenshot of a passing test suite, a link to a project, or a short writeup of what you built.",
-      "link": ""
+      "date": "2026-10-02",
+      "title": "Progress in Freecodecamp in week 5",
+      "type": "screenshot",
+      "attachments": [
+        {
+          "file": "/img/uploads/截圖-2026-12-14-09.18.24.png"
+        }
+      ]
     },
     {
-      "date": "2026-09-30",
-      "title": "test",
+      "date": "2026-10-30",
+      "title": "Progress in Freecodecamp in week 9",
+      "attachments": [
+        {
+          "file": "/img/uploads/截圖-2026-12-14-09.18.34.png"
+        }
+      ],
+      "type": "screenshot"
+    },
+    {
+      "date": "2026-11-06",
+      "title": "Progress in Freecodecamp in week 10",
+      "attachments": [
+        {
+          "file": "/img/uploads/截圖-2026-12-14-09.18.43.png"
+        }
+      ],
+      "type": "screenshot"
+    },
+    {
+      "date": "2026-11-13",
+      "title": "Progress in Freecodecamp in week 11",
       "type": "screenshot",
-      "description": "screenshot"
+      "attachments": [
+        {
+          "file": "/img/uploads/截圖-2026-12-14-09.18.49.png"
+        }
+      ]
+    },
+    {
+      "title": "Progress in Freecodecamp in week 13",
+      "date": "2026-11-27",
+      "type": "screenshot",
+      "attachments": [
+        {
+          "file": "/img/uploads/截圖-2026-12-14-09.18.56.png"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Progress in Freecodecamp in week 14",
+      "attachments": [
+        {
+          "file": "/img/uploads/截圖-2026-12-14-09.19.01.png"
+        }
+      ],
+      "type": "screenshot"
     }
   ]
 }
