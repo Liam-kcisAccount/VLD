@@ -62,7 +62,7 @@
       <div class="entry-body">
         <h3>${escapeHTML(e.title)}</h3>
         ${paragraphs(e.description)}
-        ${e.link ? `<a class="btn" href="${escapeHTML(e.link)}">View →</a>` : ""}
+        ${evidenceMediaHTML(e)}
       </div>
     </div>
   `).join("");
