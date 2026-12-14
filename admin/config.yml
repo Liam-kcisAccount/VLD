@@ -123,6 +123,23 @@ collections:
               - label: "Type"
                 name: "type"
                 widget: "select"
-                options: ["certificate", "screenshot", "project", "note"]
+                options: ["certificate", "screenshot", "project", "video", "document", "note", "link"]
               - { label: "Description", name: "description", widget: "text" }
-              - { label: "Link (optional)", name: "link", widget: "string", required: false }
+              - label: "Attachments: images, PDFs, videos (optional)"
+                name: "attachments"
+                widget: "list"
+                required: false
+                allow_add: true
+                summary: "{{caption}} {{file}}"
+                fields:
+                  - { label: "File", name: "file", widget: "file", allow_multiple: false }
+                  - { label: "Caption (optional)", name: "caption", widget: "string", required: false }
+              - label: "Links: YouTube, Google Drive, GitHub, any website (optional)"
+                name: "links"
+                widget: "list"
+                required: false
+                allow_add: true
+                summary: "{{label}} {{url}}"
+                fields:
+                  - { label: "URL", name: "url", widget: "string", pattern: ["^https?://", "Must start with http:// or https://"] }
+                  - { label: "Button text (optional)", name: "label", widget: "string", required: false }
